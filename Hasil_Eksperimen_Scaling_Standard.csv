@@ -1,0 +1,7 @@
+Algoritma,Perlakuan Data,Akurasi,Waktu (detik)
+Naïve Bayes,Dengan Scaling (Standard),0.8776247980924544,0.027872085571289062
+Naïve Bayes,Tanpa Scaling (Raw),0.8776247980924544,0.03208494186401367
+Random Forest,Dengan Scaling (Standard),0.9716175678793939,2.915813684463501
+Random Forest,Tanpa Scaling (Raw),0.9711560649180833,2.892899513244629
+SVM (Linear),Dengan Scaling (Standard),0.9149296207984001,19.560643911361694
+SVM (Linear),Tanpa Scaling (Raw),0.9146219521575264,620.6592636108398
